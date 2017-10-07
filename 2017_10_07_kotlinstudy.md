@@ -1,3 +1,9 @@
+# Kotlin Language
+
+## Reference > Basic > Basic Types
+
+> http://kotlinlang.org/docs/reference/basic-types.html
+
 ### 코틀린 변수 선언
 - var 변수명: 자료형
 - 상수는 val
