@@ -1,4 +1,4 @@
-### 데이터 클래스
+### [데이터 클래스](https://kotlinlang.org/docs/reference/data-classes.html)
 
 - `DataClass.kt` 
 
@@ -24,7 +24,7 @@ fun main(args: Array<String>){
 }
 ```
 
-- `DataClass.class.decompile.java`
+- `DataClass.decompile.java`
 
 ```java
 // DataClassKt.java
@@ -152,7 +152,7 @@ public final class Human {
 }
 ```
 
-### Singleton 유틸리티
+### [Singleton 유틸리티](https://kotlinlang.org/docs/reference/object-declarations.html)
 
 - Kotlin은 원래 java의 static에 해당하는 키워드가 존재하지 않는다
 - 하지만, 워낙 많이 사용하는 디자인 패턴 `object`키워드로 클래스를 생성하면 된다
@@ -177,7 +177,7 @@ fun main(args: Array<String>){
 }
 ```
 
-- `Singleton.class.decompile.java`
+- `Singleton.decompile.java`
 
 ```java
 // SingletoneKt.java
@@ -301,7 +301,7 @@ fun main(args: Array<String>){
 }
 ```
 
-- `CompanionObjects.class.decompile.java`
+- `CompanionObjects.decompile.java`
 
 ```java
 // IFactory.java
